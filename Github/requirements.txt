@@ -1,0 +1,10 @@
+# Dependinte Python pentru partea de laptop (worker + antrenare)
+# Instalare: pip install -r requirements.txt
+#
+# Nota: pentru suport GPU instaleaza PyTorch cu CUDA conform
+# instructiunilor de pe https://pytorch.org (varianta potrivita placii video).
+
+ultralytics>=8.4.0
+torch>=2.5.0
+opencv-python>=4.9.0
+requests>=2.31.0

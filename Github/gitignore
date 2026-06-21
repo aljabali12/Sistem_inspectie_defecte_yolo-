@@ -1,0 +1,24 @@
+# Modele antrenate (fisiere mari)
+*.pt
+models/
+
+# Seturi de date si rezultate antrenare
+dataset/
+dataset_roboflow*/
+runs/
+
+# Mediu virtual Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sistem de operare / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
